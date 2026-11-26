@@ -1,0 +1,4 @@
+# Extra packages needed only to prepare data, train and evaluate models
+-r requirements.txt
+datasets>=2.18
+matplotlib>=3.8

@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Smart Agriculture | Smart Farming. A Prosperous Tomorrow.</title>
+  <meta name="description" content="Sign in to Smart Agriculture for AI crop disease detection, practical farming recommendations, and farm management.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+
+  <noscript><p class="noscript">This app needs JavaScript. Turn it on in your browser settings and reload.</p></noscript>
+
+  <div id="boot" class="boot" role="status">
+    <div class="spinner"></div><span id="boot-text">Loading…</span>
+    <button type="button" class="btn ghost" id="boot-retry" hidden>Try again</button>
+  </div>
+
+  <div id="auth-shell" class="auth" hidden>
+    <aside class="auth-aside">
+      <div class="auth-story">
+        <div class="brand">
+          <svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true">
+            <path d="M6 38C7 17 20 7 42 6c-1 22-14 35-36 32Z" fill="currentColor"/>
+            <path d="M7 39 31 15M18 29 14 19m13-1 8 2" stroke="var(--leaf-dark)" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+          </svg>
+          <div>
+            <div class="brand-name">Smart Agriculture</div>
+            <div class="brand-sub">Smart Farming. A Prosperous Tomorrow.</div>
+          </div>
+        </div>
+        <nav class="public-nav" aria-label="Public navigation">
+          <button type="button" data-go="about">About</button>
+          <button type="button" data-go="signin">Sign In</button>
+          <button type="button" class="public-nav-register" data-go="signup">Register</button>
+        </nav>
+        <div class="auth-intro">
+          <p class="eyebrow">Grow · Detect · Recommend</p>
+          <h2>Welcome to <span>Smart Agriculture</span></h2>
+          <p class="auth-description">Your smart farming companion. Detect crop diseases, get recommendations, and manage your farm with confidence.</p>
+        </div>
+        <ul class="aside-points" aria-label="What Smart Agriculture offers">
+          <li>
+            <span class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 32 32"><circle cx="13" cy="13" r="8" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="m19 19 8 8M13 18c0-5 3-8 8-8-1 5-4 8-8 8Zm0 0-4-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <strong>AI Disease Detection</strong>
+            <span>Check crop photos for likely problems.</span>
+          </li>
+          <li>
+            <span class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 32 32"><path d="M16 3 19 8l6 1-3 5 .4 6L16 18l-6.4 2 .4-6-3-5 6-1 3-5Z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><path d="M16 11c0-3 2-5 5-5-.2 3-2 5-5 5Zm0 0c0 3-2 5-5 5 .2-3 2-5 5-5Zm-5 14h10m-5-7v7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            </span>
+            <strong>Smart Recommendations</strong>
+            <span>Get practical next steps for your farm.</span>
+          </li>
+          <li>
+            <span class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 32 32"><path d="M4 27h24M7 26V13l9-6 9 6v13M12 26v-7h8v7M4 13h24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M16 3v4m-2-2h4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            </span>
+            <strong>Farm Management</strong>
+            <span>Keep track of farms, crops, and tasks.</span>
+          </li>
+        </ul>
+      </div>
+      <div class="auth-aside-footer">
+        <span class="footer-leaf" aria-hidden="true">✦</span>
+        <span>Together for a smarter, greener agriculture.</span>
+      </div>
+    </aside>
+
+    <main class="auth-main" id="auth-main">
+
+      <!-- ====================== About ====================== -->
+      <section class="about-page" data-auth="about" aria-labelledby="h-about" hidden>
+        <nav class="about-nav" aria-label="About page navigation">
+          <button type="button" class="about-brand" data-go="about" aria-label="Smart Agriculture home">
+            <span class="about-brand-mark" aria-hidden="true">SA</span>
+            <span>
+              <strong>Smart Agriculture</strong>
+              <small>Smart Farming. A Prosperous Tomorrow.</small>
+            </span>
+          </button>
+          <div class="about-nav-actions">
+            <button type="button" class="about-nav-link" data-go="signin">Sign In</button>
+            <button type="button" class="about-nav-register" data-go="signup">Register</button>
+          </div>
+        </nav>
+
+        <div class="about-hero">
+          <div class="about-hero-copy">
+            <p class="eyebrow">About Smart Agriculture</p>
+            <h1 id="h-about" tabindex="-1">Technology that helps farmers grow with confidence</h1>
+            <p>Smart Agriculture is a practical farming support system that brings crop guidance, disease detection, expert support, and farm management together in one place.</p>
+            <div class="about-actions">
+              <button type="button" class="btn primary" data-go="signup">Create an Account</button>
+              <button type="button" class="btn ghost" data-go="signin">Sign In</button>
+            </div>
+          </div>
+          <div class="about-hero-image" role="img" aria-label="Farmer using the Smart Agriculture platform"></div>
+        </div>
+
+        <div class="about-content">
+          <section class="about-services" aria-labelledby="h-services">
+            <div class="section-heading">
+              <p class="eyebrow">What we do</p>
+              <h2 id="h-services">One system for smarter farm decisions</h2>
+            </div>
+            <div class="about-feature-grid">
+              <article>
+                <span class="about-feature-number">01</span>
+                <h3>Crop recommendations</h3>
+                <p>Get data-informed crop suggestions and practical soil and weather guidance for better planning.</p>
+              </article>
+              <article>
+                <span class="about-feature-number">02</span>
+                <h3>Disease detection</h3>
+                <p>Upload crop images to identify likely diseases and receive clear next-step recommendations.</p>
+              </article>
+              <article>
+                <span class="about-feature-number">03</span>
+                <h3>Farmer and expert portals</h3>
+                <p>Farmers can manage crops and reports while experts provide professional support and guidance.</p>
+              </article>
+            </div>
+          </section>
+
+          <section class="developer-section" aria-labelledby="h-developer">
+            <div class="developer-photo">
+              <img src="{{ url_for('static', filename='images/developer.jpg') }}" alt="Developer of Smart Agriculture">
+            </div>
+            <div class="developer-copy">
+              <p class="eyebrow">Meet the developer</p>
+              <h2 id="h-developer">Built to make agriculture smarter</h2>
+              <p>I am the developer behind Smart Agriculture. My goal is to use technology to give farmers useful, accessible tools for detecting crop problems and making informed decisions.</p>
+              <div class="developer-contact" aria-label="Developer contact information">
+                <a href="tel:+250787901354"><span>Phone</span><strong>+250 787 901 354</strong></a>
+                <a href="mailto:hashimntwari@gmil.com"><span>Email</span><strong>hashimntwari@gmil.com</strong></a>
+              </div>
+            </div>
+          </section>
+
+          <section class="about-contact" aria-labelledby="h-contact">
+            <div>
+              <p class="eyebrow">Contact and support</p>
+              <h2 id="h-contact">Need help or want to know more?</h2>
+            </div>
+            <div class="about-contact-actions">
+              <a href="tel:+250787901354">Call +250 787 901 354</a>
+              <a href="mailto:hashimntwari@gmil.com">Email us</a>
+            </div>
+          </section>
+        </div>
+      </section>
+
+      <!-- ====================== Sign in ====================== -->
+      <section class="auth-card" data-auth="signin" aria-labelledby="h-signin" hidden>
+        <div class="signin-brand" aria-hidden="true">
+          <svg class="signin-mark" viewBox="0 0 48 48">
+            <path d="M6 38C7 17 20 7 42 6c-1 22-14 35-36 32Z" fill="currentColor"/>
+            <path d="M7 39 31 15M18 29 14 19m13-1 8 2" stroke="var(--leaf-dark)" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+          </svg>
+        </div>
+        <form id="signin-form" novalidate>
+          <h1 id="h-signin" tabindex="-1">Sign in to Smart Agriculture</h1>
+          <p class="lede">Access your account to continue.</p>
+          <p class="notice" id="signin-notice" role="status" hidden></p>
+          <p class="form-error" role="alert" hidden></p>
+
+          <div class="field">
+            <label for="si-email">Email</label>
+            <div class="signin-input-wrap">
+              <svg class="signin-field-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2Zm0 2 8 6 8-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <input type="email" id="si-email" name="email" placeholder="Email address" autocomplete="username" inputmode="email" autocapitalize="none" spellcheck="false" required aria-describedby="si-email-err">
+            </div>
+            <p class="field-error" id="si-email-err" data-error-for="email" hidden></p>
+          </div>
+
+          <div class="field">
+            <div class="label-row">
+              <label for="si-password">Password</label>
+              <button type="button" class="link" data-go="forgot">Forgot password?</button>
+            </div>
+            <div class="pw">
+              <svg class="signin-field-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3m-4 5v2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+              <input type="password" id="si-password" name="password" placeholder="Password" autocomplete="current-password" required aria-describedby="si-password-err">
+              <button type="button" class="pw-toggle" aria-pressed="false" aria-controls="si-password">Show</button>
+            </div>
+            <p class="field-error" id="si-password-err" data-error-for="password" hidden></p>
+          </div>
+
+          <label class="check remember"><input type="checkbox" name="remember" checked> Keep me signed in on this device</label>
+          <button type="submit" class="btn primary wide signin-submit">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h5a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2h-5M10 16l4-4-4-4m4 4H3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            Sign In
+          </button>
+        </form>
+        <div class="auth-divider"><span>OR</span></div>
+        <details class="staff-access">
+          <summary>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 4 5v6c0 5 3.4 9 8 11 4.6-2 8-6 8-11V5l-8-3Zm-1 6h2v5h-2zm0 7h2v2h-2z" fill="currentColor"/></svg>
+            <span>Staff &amp; Expert Access</span>
+            <svg class="access-chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </summary>
+          <div class="staff-links">
+            <a href="/admin"><strong>Super Admin</strong><span>Open the Admin Console</span></a>
+            <a href="/expert"><strong>Expert</strong><span>Open the Expert Portal</span></a>
+          </div>
+        </details>
+        <p class="staff-hint">For Super Admins and Experts only.</p>
+        <button type="button" class="create-account" data-go="signup">
+          <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M5 27C6 14 14 6 27 5c0 14-8 22-20 22Z" fill="currentColor"/><path d="M6 27 20 13" stroke="var(--paper)" stroke-width="1.8" stroke-linecap="round" fill="none"/></svg>
+          <span>New here? <strong>Create an Account</strong></span>
+          <svg class="create-chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+      </section>
+
+      <!-- ====================== Create account ====================== -->
+      <section class="auth-card" data-auth="signup" aria-labelledby="h-signup" hidden>
+        <form id="signup-form" novalidate>
+          <h1 id="h-signup" tabindex="-1">Create your account</h1>
+          <p class="lede">It takes a minute. Your results are saved privately to your account.</p>
+          <p class="form-error" role="alert" hidden></p>
+
+          <div class="field">
+            <label for="su-name">Full name</label>
+            <input type="text" id="su-name" name="name" autocomplete="name" required aria-describedby="su-name-err">
+            <p class="field-error" id="su-name-err" data-error-for="name" hidden></p>
+          </div>
+
+          <div class="field">
+            <label for="su-email">Email</label>
+            <input type="email" id="su-email" name="email" autocomplete="username" inputmode="email" autocapitalize="none" spellcheck="false" required aria-describedby="su-email-err">
+            <p class="field-error" id="su-email-err" data-error-for="email" hidden></p>
+          </div>
+
+            <div class="field">
+              <label for="su-password">Password</label>
+              <div class="pw">
+                <input type="password" id="su-password" name="password" autocomplete="new-password" required aria-describedby="su-password-err su-rules">
+                <button type="button" class="pw-toggle" aria-pressed="false" aria-controls="su-password">Show</button>
+              </div>
+              <p class="field-error" id="su-password-err" data-error-for="password" hidden></p>
+              <div class="pw-meter" id="su-meter" hidden><div class="pw-bars"><i></i><i></i><i></i><i></i></div><span class="pw-level" aria-live="polite"></span></div>
+              <ul class="rules" id="su-rules" aria-label="Password rules"></ul>
+            </div>
+
+          <div class="field">
+            <label for="su-confirm">Confirm password</label>
+            <div class="pw">
+              <input type="password" id="su-confirm" name="confirm" autocomplete="new-password" required aria-describedby="su-confirm-err">
+              <button type="button" class="pw-toggle" aria-pressed="false" aria-controls="su-confirm">Show</button>
+            </div>
+            <p class="field-error" id="su-confirm-err" data-error-for="confirm" hidden></p>
+          </div>
+
+          <button type="submit" class="btn primary wide">Create account</button>
+          <p class="switch">Already have an account? <button type="button" class="link" data-go="signin">Sign in</button></p>
+        </form>
+      </section>
+
+      <!-- ====================== Forgot password ====================== -->
+      <section class="auth-card" data-auth="forgot" aria-labelledby="h-forgot" hidden>
+        <form id="forgot-form" novalidate>
+          <h1 id="h-forgot" tabindex="-1">Reset your password</h1>
+          <p class="lede">Enter the email you signed up with. We will send a link to choose a new password.</p>
+          <p class="form-error" role="alert" hidden></p>
+          <div class="field">
+            <label for="fp-email">Email</label>
+            <input type="email" id="fp-email" name="email" autocomplete="username" inputmode="email" autocapitalize="none" spellcheck="false" required aria-describedby="fp-email-err">
+            <p class="field-error" id="fp-email-err" data-error-for="email" hidden></p>
+          </div>
+          <button type="submit" class="btn primary wide">Send reset link</button>
+          <p class="switch"><button type="button" class="link" data-go="signin">Back to sign in</button></p>
+        </form>
+        <div id="forgot-sent" hidden>
+          <h1 tabindex="-1" id="h-forgot-sent">Check your email</h1>
+          <p class="lede" id="forgot-sent-text"></p>
+          <p class="hint">Nothing arrived? Look in your spam folder, or try again in a few minutes.</p>
+          <p class="notice" id="dev-link-box" hidden>Local demo mode: <a id="dev-link" href="#"></a></p>
+          <button type="button" class="btn ghost wide" data-go="signin">Back to sign in</button>
+        </div>
+      </section>
+
+      <!-- ====================== Choose a new password ====================== -->
+      <section class="auth-card" data-auth="reset" aria-labelledby="h-reset" hidden>
+        <form id="reset-form" novalidate>
+          <h1 id="h-reset" tabindex="-1">Choose a new password</h1>
+          <p class="lede">Pick a password you have not used on this account before.</p>
+          <p class="form-error" role="alert" hidden></p>
+
+            <div class="field">
+              <label for="rs-password">New password</label>
+              <div class="pw">
+                <input type="password" id="rs-password" name="password" autocomplete="new-password" required aria-describedby="rs-password-err rs-rules">
+                <button type="button" class="pw-toggle" aria-pressed="false" aria-controls="rs-password">Show</button>
+              </div>
+              <p class="field-error" id="rs-password-err" data-error-for="password" hidden></p>
+              <div class="pw-meter" id="rs-meter" hidden><div class="pw-bars"><i></i><i></i><i></i><i></i></div><span class="pw-level" aria-live="polite"></span></div>
+              <ul class="rules" id="rs-rules" aria-label="Password rules"></ul>
+            </div>
+          <div class="field">
+            <label for="rs-confirm">Confirm new password</label>
+            <div class="pw">
+              <input type="password" id="rs-confirm" name="confirm" autocomplete="new-password" required aria-describedby="rs-confirm-err">
+              <button type="button" class="pw-toggle" aria-pressed="false" aria-controls="rs-confirm">Show</button>
+            </div>
+            <p class="field-error" id="rs-confirm-err" data-error-for="confirm" hidden></p>
+          </div>
+          <button type="submit" class="btn primary wide">Save new password</button>
+        </form>
+        <div id="reset-bad" hidden>
+          <h1 tabindex="-1" id="h-reset-bad">This link no longer works</h1>
+          <p class="lede">Reset links expire after a short time and can only be used once. Request a new one.</p>
+          <button type="button" class="btn primary wide" data-go="forgot">Request a new link</button>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <script src="{{ url_for('static', filename='auth.js') }}"></script>
+</body>
+</html>

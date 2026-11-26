@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0f3d2a">
+  <title>Farmer Portal</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='farmer/farmer.css') }}">
+</head>
+<body>
+  <div id="boot" class="boot" role="status">Loading your portal…</div>
+  <div id="auth" hidden></div>
+
+  <div id="app" class="app" hidden>
+    <aside class="rail" id="rail" aria-label="Main"></aside>
+    <div class="main-col">
+      <header class="topbar" id="topbar"></header>
+      <main id="view" tabindex="-1"></main>
+    </div>
+    <nav class="tabbar" id="tabbar" aria-label="Main"></nav>
+    <div class="sheet" id="more" hidden></div>
+  </div>
+
+  <div id="modal" class="modal" hidden></div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <noscript><p class="boot">The Farmer Portal needs JavaScript. Please turn it on and reload.</p></noscript>
+  <script src="{{ url_for('static', filename='farmer/i18n.js') }}" defer></script>
+  <script src="{{ url_for('static', filename='farmer/farmer.js') }}" defer></script>
+</body>
+</html>

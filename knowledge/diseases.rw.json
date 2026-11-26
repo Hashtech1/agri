@@ -1,0 +1,322 @@
+{
+ "_meta": {
+  "note": "Kinyarwanda overlay for diseases.json. DRAFT: must be reviewed by a Kinyarwanda speaker and an agronomist before farmers rely on it."
+ },
+ "Anthracnose": {
+  "display_name": "Anthracnose",
+  "spread": "Yandurira mu mazi y'imvura no mu muyaga; yiyongera cyane mu bihe by'ubushyuhe n'imvura.",
+  "summary": "Indwara y'ibihumyo itera ibibara by'umukara bishinyitse ku mababi, ku biti no ku mbuto.",
+  "causes": "Ibihumyo bya Colletotrichum bitwarwa n'ibisigazwa by'ibimera byarwaye, imbuto zitera n'ibikoresho, bikandurira mu mazi.",
+  "see_expert_if": "Ibibara biri ku mbuto cyangwa ku biti, cyangwa hejuru ya kimwe cya gatatu cy'amababi cyarwaye.",
+  "risk_note": "Ubushyuhe buvanze n'ubuhehere cyangwa imvura bituma indwara yiyongera.",
+  "symptoms": [
+   "Ibibara by'ikigina cyangwa umukara ku mababi, akenshi bifite umurongo w'umuhondo",
+   "Ibibara bishinyitse ku biti, ku ndabo cyangwa ku mbuto",
+   "Ibibara bifatana bigatuma amababi yuma agahunguka",
+   "Kubora kw'imbuto mu gihe zeze cyangwa zibitswe"
+  ],
+  "immediate_actions": [
+   "Tora amababi, amashami n'imbuto byarwaye cyane ubishyire mu mufuka",
+   "Ntubishyire muri kompositi. Ubitwike cyangwa ubitabe mu butaka bwimbitse",
+   "Irinde gukorera mu murima ibimera bitose kugira ngo udakwirakwiza uduce tw'ibihumyo"
+  ],
+  "organic_options": [
+   "Imiti ishingiye kuri kuprimu (copper) yemewe mu buhinzi-karemano mu bice byinshi. Reba amabwiriza y'iwanyu kandi ukurikize ibiri ku gapaki",
+   "Tema ibiti neza kugira ngo umwuka n'urumuri bigere hagati mu gihingwa"
+  ],
+  "chemical_options": [
+   "Umuti urwanya ibihumyo wemewe, uhitamo ufashijwe n'umukozi ushinzwe ubuhinzi",
+   "Hindura amoko y'imiti urwanya ibihumyo kugira ngo indwara itayimenyera"
+  ],
+  "prevention": [
+   "Koresha imbuto cyangwa ingemwe zizima kandi zisukuye",
+   "Suka amazi ku gishyitsi cy'igihingwa, ntuyasuke ku mababi",
+   "Kuraho amababi yaguye n'imbuto zishaje nyuma yo gusarura",
+   "Hinga uhinduranya ibihingwa aho bishoboka",
+   "Hinga amoko arwanya indwara niba umucuruzi wawe ayafite"
+  ]
+ },
+ "Aphids": {
+  "display_name": "Aphids",
+  "spread": "Byororoka vuba cyane kandi bishobora gukwirakwiza virusi hagati y'ibimera.",
+  "summary": "Udukoko duto dunyunyuza ubuki bw'igihingwa, dukunze kwiyegeranya ku mashami mato no munsi y'amababi.",
+  "causes": "Kwiyongera kw'udukoko, akenshi iyo udukoko dufasha turya ibyonnyi twishwe n'imiti yica ibintu byinshi, cyangwa iyo igihingwa cyashyizweho ifumbire y'azote nyinshi.",
+  "see_expert_if": "Amababi arizingurura cyangwa agaragaza ibara rya mozayike, bishobora kugaragaza ko udukoko twakwirakwije virusi.",
+  "risk_note": "Ibihe by'ubushyuhe buringaniye kandi bidafite imvura bituma udukoko twiyongera vuba.",
+  "symptoms": [
+   "Udukoko duto tw'icyatsi, ikigina cyangwa umuhondo twiyegeranyije ku mababi mashya",
+   "Amababi yizingiye, yahinamye cyangwa asa n'umuhondo",
+   "Ibintu bifatana by'ubuki ku mababi n'ibibara by'ikigina",
+   "Ibimonyo bizamuka bikamanuka ku gihingwa"
+  ],
+  "immediate_actions": [
+   "Reba munsi y'amababi ku bimera byinshi urebe uko byakwirakwiriye",
+   "Karaba udukoko ukoresheje amazi menshi afite imbaraga cyangwa ubihanagure n'intoki",
+   "Kuraho ukarimbure amashami yibasiwe cyane"
+  ],
+  "organic_options": [
+   "Isabune yica udukoko cyangwa amavuta ya neem, bisutswe munsi y'amababi",
+   "Shishikariza udukoko dufasha turya aphids (nka ladybird) uhinga indabo hafi y'umurima"
+  ],
+  "chemical_options": [
+   "Umuti wihariye wica aphids wemewe ku gihingwa cyawe, ukoreshwa gusa iyo udukoko turenze urugero rwemewe aho uri",
+   "Irinde imiti yica ibintu byinshi kuko yica n'udukoko dufasha"
+  ],
+  "prevention": [
+   "Ntukoreshe ifumbire y'azote ikabije",
+   "Rwanya ibimonyo kuko birinda aphids abazirya",
+   "Kuraho ibyatsi bibi ku nkengero z'umurima",
+   "Genzura buri cyumweru mu gihe cy'ihinga"
+  ]
+ },
+ "Fall_Armyworm": {
+  "display_name": "Fall Armyworm",
+  "spread": "Inyenzi zigurukira intera ndende kandi inyo zishobora kumara umurima mu minsi mike. Ni kimwe mu byonnyi by'ingenzi muri Afurika.",
+  "summary": "Inyo zirya amababi kandi zitobora aho igihingwa gikurira, bishobora kwangiza vuba ibihingwa bito.",
+  "causes": "Spodoptera frugiperda. Ingore zitera amagi ku mababi, naho inyo ntoya zirya imbere mu mutima w'igihingwa (whorl).",
+  "see_expert_if": "Hejuru ya 5 kugeza kuri 10 mu bimera 100 bigaragaza ibyangiritse bishya, cyangwa igihingwa kikiri gito.",
+  "risk_note": "Ubushyuhe bwihutisha imikurire y'inyo kandi bukongera umubare w'ibisekuru.",
+  "symptoms": [
+   "Imyobo ikebaguye n'ibice bikwatuwe bimeze nk'amadirishya ku mababi",
+   "Imyanda imeze nk'ivu ry'ibiti mu mutima w'igihingwa cyangwa aho amababi afatira",
+   "Inyo zifite ikimenyetso cya Y kigeretse ku mutwe n'utudomo tune tw'umukara ku mpera y'umubiri",
+   "Amagi ateranye apfundikiwe n'ibisebe by'ikigina ku ibabi"
+  ],
+  "immediate_actions": [
+   "Genzura umurima ubu: reba ibimera 20 cyangwa birenga ugenda mu buryo bw'impeta zigoramye (zig-zag)",
+   "Ponda amagi kandi ufate inyo n'intoki mu gitondo cya kare cyangwa nimugoroba",
+   "Rwanya hakiri kare. Inyo ntoya ziroroshye kurwanya kurusha inini"
+  ],
+  "organic_options": [
+   "Imiti y'ibinyabuzima nka Bacillus thuringiensis (Bt) cyangwa ishingiye kuri neem, isutswe mu mutima w'igihingwa",
+   "Guhingira hamwe 'push-pull' hakoreshejwe desmodium hagati y'imirongo na Napier ku nkengero"
+  ],
+  "chemical_options": [
+   "Umuti wica udukoko wemewe usutswe mu mutima w'igihingwa, ukurikije amabwiriza y'igihugu n'ibiri ku gapaki",
+   "Hindura amoko y'imiti hagati yo gutera kandi wirinde gutera igihe inyo zimaze kuba nini"
+  ],
+  "prevention": [
+   "Tera kare kandi mu gihe kimwe n'abaturanyi",
+   "Hingira hamwe ibihingwa cyangwa ukoreshe push-pull aho bishoboka",
+   "Irinde ibyatsi bibi bibera icyonnyi icumbi",
+   "Genzura buri cyumweru kuva igihingwa kikiri gito"
+  ]
+ },
+ "Healthy": {
+  "display_name": "Igihingwa kizima",
+  "spread": "Nta kibazo cyabonetse.",
+  "summary": "Iyi model ntiyabonye indwara cyangwa udukoko iri ishyigikiye kuri iyi foto. Ibi ntibihamya ko igihingwa kizima.",
+  "causes": "",
+  "see_expert_if": "Igihingwa gisa n'igifite ikibazo ariko ifoto yerekana ko gifite ubuzima bwiza. Reba ibibazo by'imizi, ibiti cyangwa intungamubiri.",
+  "risk_note": null,
+  "symptoms": [],
+  "immediate_actions": [
+   "Niba ubonye ibimenyetso, ongera ufate ifoto yegereye kandi ifite urumuri rwiza y'ibabi ryangiritse; gerageza no gufata ifoto y'uruhande rwo munsi.",
+   "Niba ibimenyetso bikomeje gukwirakwira cyangwa igihingwa kigenda kimererwa nabi, baza umukozi ushinzwe ubuhinzi wo hafi."
+  ],
+  "organic_options": [
+   "Ifumbire ya kompositi cyangwa iy'imborera yaboze neza kugira ngo ubutaka bugumane uburumbuke"
+  ],
+  "chemical_options": [],
+  "prevention": [
+   "Suka amazi buri gihe, kandi ku gishyitsi cy'igihingwa",
+   "Genzura umurima buri cyumweru, harimo no munsi y'amababi",
+   "Sukura ibikoresho n'inkweto igihe uva mu murima ujya mu wundi",
+   "Kuraho ibyatsi bibi bibera udukoko n'indwara icumbi"
+  ]
+ },
+ "Leaf_Curl_Virus": {
+  "display_name": "Virusi yizingurura amababi",
+  "spread": "Yandurira cyane cyane mu dukoko tw'umweru (whiteflies). Ibimera byanduye ntibishobora gukira.",
+  "summary": "Indwara ya virusi itwarwa na whiteflies ituma amababi yizingurura, akabyimba kandi igihingwa kikagwingira.",
+  "causes": "Begomoviruses, zitwarwa hagati y'ibimera na whiteflies. Nta muti wo gutera ukiza virusi.",
+  "see_expert_if": "Ibimera birenze bike bigaragaza ibimenyetso. Gukwirakwira kuba vuba kandi igihingwa gishobora gukenera gutererwa bundi bushya.",
+  "risk_note": "Ubushyuhe bwinshi butagira imvura bukunze guteza ubwiyongere bwa whiteflies.",
+  "symptoms": [
+   "Amababi yizingurura hejuru cyangwa hasi akabyimba cyangwa agakomera",
+   "Ibara ry'umuhondo cyangwa imiyoboro y'amababi ibyimbye",
+   "Ibimera bigwingiye bifite amababi mato",
+   "Kudatanga indabo n'imbuto neza"
+  ],
+  "immediate_actions": [
+   "Kuraho ukarimbure hakiri kare ibimera byanduye cyane kugira ngo bitakwirakwiza virusi",
+   "Reba whiteflies. Hungabanya igihingwa urebe udukoko duto tw'umweru tuguruka",
+   "Kuraho ibyatsi bibi bikikije umurima bishobora kubika virusi n'udukoko"
+  ],
+  "organic_options": [
+   "Imitego y'umuhondo ifata udukoko ifasha gukurikirana no kugabanya whiteflies",
+   "Amavuta ya neem cyangwa isabune yica udukoko, bisutswe munsi y'amababi",
+   "Igitambaro kirabagirana gitwikiriye ubutaka (reflective mulch) kibuza whiteflies kuza"
+  ],
+  "chemical_options": [
+   "Umuti wica udukoko wemewe urwanya whiteflies. Urinda ibimera bizima ariko ntukiza ibyanduye"
+  ],
+  "prevention": [
+   "Koresha amoko arwanya cyangwa yihanganira indwara aho aboneka",
+   "Rerera ingemwe munsi y'inzitiramubu y'udukoko",
+   "Kuraho ibisigazwa by'igihingwa cyashize n'ibimera byimeza",
+   "Irinde guhinga hafi y'umurima wanduye ushaje"
+  ]
+ },
+ "Mites": {
+  "display_name": "Mites",
+  "spread": "Bikwirakwizwa n'umuyaga, ibikoresho n'imyenda. Umubare wiyongera cyane mu bihe by'ubushyuhe butagira imvura.",
+  "summary": "Udukoko duto cyane dunyunyuza igihingwa, dukunze kuba munsi y'ibabi, dusiga utudomo duto na rimwe na rimwe imyenda imeze nk'iy'igitagangurirwa.",
+  "causes": "Spider mites n'andi moko ya mites, yiyongera vuba mu bihe by'ubushyuhe, ubwumutse n'umukungugu.",
+  "see_expert_if": "Imyenda imeze nk'iy'igitagangurirwa ni myinshi cyangwa amababi arahunguka ku bimera byinshi.",
+  "risk_note": "Ubushyuhe n'ubwumutse bituma ubwiyongere buba.",
+  "symptoms": [
+   "Utudomo duto dutukura cyangwa ibara ry'umuringa ku mababi",
+   "Imyenda yoroheje munsi y'amababi cyangwa ku mashami",
+   "Amababi yuma, yizingura cyangwa ahunguka hakiri kare",
+   "Utudomo duto tugenda tugaragara ukoresheje ikirahure kinini (hand lens)"
+  ],
+  "immediate_actions": [
+   "Reba munsi y'amababi ukoresheje ikirahure kinini cyangwa uburyo bwo kwegereza (zoom) bwa telefoni",
+   "Karaba ibimera ukoresheje amazi afite imbaraga kugira ngo utwo dukoko dumanuke",
+   "Kuraho ukarimbure amababi yibasiwe cyane"
+  ],
+  "organic_options": [
+   "Amavuta y'ubuhinzi, isabune yica udukoko cyangwa amavuta ya neem, bisutswe neza munsi y'amababi",
+   "Mites zirya izindi mites, aho ziboneka"
+  ],
+  "chemical_options": [
+   "Umuti wica mites wemewe, ukoreshwa gusa iyo bwemejwe ko ziri mu murima. Hindura imiti kuko mites zimenyera vuba"
+  ],
+  "prevention": [
+   "Gabanya umukungugu ku nzira no ku nkengero z'umurima",
+   "Irinde ko ibimera bibura amazi, kuko ibimera bibabaye bikurura mites",
+   "Irinde imiti yica ibintu byinshi kuko yica udukoko turya mites",
+   "Genzura buri gihe mu bihe by'ubushyuhe n'ubwumutse"
+  ]
+ },
+ "Mosaic_Virus": {
+  "display_name": "Virusi ya mozayike",
+  "spread": "Yandurira mu dukoko dunyunyuza (aphids, whiteflies), imbuto n'ingemwe zanduye, n'ibikoresho byanduye. Ibimera byanduye ntibishobora gukira.",
+  "summary": "Indwara ya virusi ituma amababi agira ibara ry'icyatsi cyoroshye n'icyijimye bivanze, ikagabanya umusaruro.",
+  "causes": "Virusi nyinshi z'ibimera, zitwarwa n'udukoko dunyunyuza, ingemwe zanduye n'ibikoresho byanduye.",
+  "see_expert_if": "Ibimenyetso bigaragara ku bimera byinshi, cyangwa uteganya kubika imbuto cyangwa gutema ingemwe kuri iki gihingwa.",
+  "risk_note": "Ibyago biriyongera iyo aphids cyangwa whiteflies ari nyinshi.",
+  "symptoms": [
+   "Ibara ry'icyatsi cyoroshye n'icyijimye cyangwa umuhondo bivanze ku mababi",
+   "Amababi yagoramye, yahinamye cyangwa mato",
+   "Gukura gahoro",
+   "Imbuto zihindutse cyangwa zidafite ibara ryiza"
+  ],
+  "immediate_actions": [
+   "Kuraho ukarimbure hakiri kare ibimera byanduye. Ntubishyire muri kompositi",
+   "Karaba intoki kandi usukure ibikoresho nyuma yo gukora ku bimera byanduye",
+   "Reba aphids cyangwa whiteflies kandi ubirwanye"
+  ],
+  "organic_options": [
+   "Imitego y'umuhondo n'imiti ya neem cyangwa isabune kugira ngo ugabanye udukoko dutwara virusi",
+   "Igitambaro kirabagirana gitwikiriye ubutaka kibuza udukoko"
+  ],
+  "chemical_options": [
+   "Nta muti w'imiti ukiza virusi. Imiti yica udukoko ifasha gusa mu kugabanya udukoko dutwara virusi"
+  ],
+  "prevention": [
+   "Gura imbuto n'ingemwe zifite icyemezo kandi zitarimo virusi",
+   "Koresha amoko arwanya indwara aho aboneka",
+   "Rwanya ibyatsi bibi bibika virusi",
+   "Ntukabike imbuto cyangwa ngo ukure ingemwe ku bimera byanduye"
+  ]
+ },
+ "Powdery_Mildew": {
+  "display_name": "Ifu y'umweru ku mababi (Powdery Mildew)",
+  "spread": "Uduce tw'ibihumyo tugenda mu muyaga. Bitandukanye n'ibindi bihumyo byinshi, bishobora gukwirakwira nta mvura.",
+  "summary": "Indwara y'ibihumyo ikora igitwikirizo cy'ifu y'umweru ku mababi, ku biti no rimwe na rimwe ku mbuto.",
+  "causes": "Ibihumyo bikura hejuru y'igihingwa kandi bikunda ubushyuhe buringaniye, ubuhehere bwinshi ariko amababi yumutse.",
+  "see_expert_if": "Imbuto zibasiwe, cyangwa igitwikirizo kigarutse nyuma yo kuvura kabiri.",
+  "risk_note": "Amajoro akonje n'amanywa ashyushye n'ubuhehere bwinshi biyifasha.",
+  "symptoms": [
+   "Ibibara by'ifu y'umweru cyangwa ikigina hejuru y'amababi",
+   "Amababi ahinduka umuhondo, agoramye cyangwa yuma",
+   "Igitwikirizo ku mashami mato, ku mababi y'imitwe cyangwa ku mbuto",
+   "Guhunguka kw'amababi hakiri kare mu gihe indwara ikaze"
+  ],
+  "immediate_actions": [
+   "Kuraho ushyire mu mufuka amababi yibasiwe cyane",
+   "Tera ibimera ubihaye umwanya cyangwa utere ibiti kugira ngo umwuka ugere hagati",
+   "Rwanya hakiri kare. Biragoye cyane kuyihagarika imaze gutwikira igihingwa"
+  ],
+  "organic_options": [
+   "Potassium bicarbonate cyangwa umuti w'amata",
+   "Imiti ya sulfure cyangwa amavuta ya neem. Ntukoreshe sulfure mu bushyuhe bwinshi cyane kuko ushobora gutwika amababi"
+  ],
+  "chemical_options": [
+   "Umuti urwanya ibihumyo wemewe urwanya powdery mildew ku gihingwa cyawe. Hindura amoko y'imiti kugira ngo indwara itayimenyera"
+  ],
+  "prevention": [
+   "Hinga amoko arwanya indwara aho aboneka",
+   "Tera ibimera ubihaye umwanya uhagije, wirinde kubitsindagira",
+   "Irinde azote nyinshi, kuko itera gukura koroshye indwara ikunda",
+   "Genzura mu byumweru bikurikira ibihe by'ubuhehere"
+  ]
+ },
+ "Shoot_and_Fruit_Borer": {
+  "display_name": "Udukoko dutobora amashami n'imbuto (Shoot and Fruit Borer)",
+  "spread": "Inyenzi zitera amagi ku mashami no ku mbuto. Inyo zihishwa imbere mu gihingwa bityo ibyangiritse bigaragara bitinze.",
+  "summary": "Inyo zitobora amashami n'imbuto, bigatuma imitwe y'amashami ihunguka kandi umusaruro ukangirika.",
+  "causes": "Inyo z'inyenzi zitobora amashami yoroshye n'imbuto, aho imiti igera bigoranye.",
+  "see_expert_if": "Hejuru ya 1 mu 10 mu mashami cyangwa imbuto byangiritse.",
+  "risk_note": "Ubushyuhe bwihutisha imikurire.",
+  "symptoms": [
+   "Imitwe y'amashami ihunguka cyangwa yumye",
+   "Utwobo duto twinjiriramo ku mbuto cyangwa ku mashami, akenshi dupfundikiwe n'imyanda",
+   "Imbuto zangiritse imbere kandi zigwa hakiri kare",
+   "Inyo cyangwa imyanda imeze nk'ivu ry'ibiti hafi y'utwobo"
+  ],
+  "immediate_actions": [
+   "Tema ukarimbure amashami yahunguye n'imbuto zangiritse. Inyo ziri imbere, bityo ntukabijugunye gusa",
+   "Genzura umurima buri minsi mike urebe utwobo dushya",
+   "Kusanya ukarimbure imbuto zaguye"
+  ],
+  "organic_options": [
+   "Imitego ya pheromone ikurikirana ibikorwa by'inyenzi",
+   "Imiti ya Bt cyangwa ishingiye kuri neem itewe igihe inyo ari nto mbere y'uko zitobora"
+  ],
+  "chemical_options": [
+   "Umuti wica udukoko wemewe utewe igihe inyenzi zikora kandi inyo ziri hanze. Kurikiza ibiri ku gapaki kandi uhindure imiti"
+  ],
+  "prevention": [
+   "Kuraho ukarimbure ibisigazwa by'ibihingwa nyuma yo gusarura",
+   "Hinduranya n'ibihingwa bitabera icyonnyi icumbi",
+   "Koresha imitego ya pheromone nk'imenyesha rya kare",
+   "Sarura imbuto ku gihe"
+  ]
+ },
+ "Thrips": {
+  "display_name": "Thrips",
+  "spread": "Ibyonnyi bifite amababa bigenda hagati y'ibimera. Zimwe muri thrips zinatwara virusi.",
+  "summary": "Udukoko duto cyane dufite umubiri muremure, dukuraho ibice by'amababi n'indabo bigasigaho imirongo y'ikigina n'utudomo tw'umukara.",
+  "causes": "Thrips zikuraho uturemangingo tw'igihingwa zikatunyunyuza. Ziyongera vuba mu bihe by'ubushyuhe butagira imvura.",
+  "see_expert_if": "Imbuto cyangwa indabo zifite inkovu, cyangwa ibimera bigaragaza ibimenyetso byo guhunguka bishobora kuba virusi.",
+  "risk_note": "Ubushyuhe butagira imvura butuma ubwiyongere buba.",
+  "symptoms": [
+   "Imirongo n'utudomo tw'ikigina cyangwa umuringa ku mababi",
+   "Imyanda mito y'umukara",
+   "Amababi mashya yagoramye n'indabo cyangwa imbuto zifite inkovu",
+   "Indabo zigwa zitarabumbuka"
+  ],
+  "immediate_actions": [
+   "Bita ururabyo cyangwa ishami hejuru y'urupapuro rw'umweru urebe utuntu duto tugenda",
+   "Kuraho amababi n'indabo byangiritse cyane",
+   "Shyiraho imitego y'ubururu cyangwa y'umuhondo ifata udukoko urebe umubare uriho"
+  ],
+  "organic_options": [
+   "Isabune yica udukoko cyangwa amavuta ya neem, bisutswe neza ku ndabo no munsi y'amababi",
+   "Imiti ishingiye kuri spinosad aho yemewe mu buhinzi-karemano",
+   "Igitambaro kirabagirana gitwikiriye ubutaka kibuza thrips"
+  ],
+  "chemical_options": [
+   "Umuti wica udukoko wemewe urwanya thrips ku gihingwa cyawe. Hindura imiti kuko zimenyera vuba"
+  ],
+  "prevention": [
+   "Rwanya ibyatsi bibi n'ibimera byimeza bikikije umurima",
+   "Irinde guhinga hafi y'ibitunguru, ipamba cyangwa ibindi bihingwa byibasiwe cyane",
+   "Suka amazi ahagije ibimera. Ibimera bibabaye byangirika cyane",
+   "Rinda udukoko dufasha wirinda imiti yica ibintu byinshi"
+  ]
+ }
+}

@@ -1,0 +1,10 @@
+dataset
+data
+docs
+reports
+scripts
+tests
+__pycache__
+*.pyc
+.git
+.env

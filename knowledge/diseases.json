@@ -1,0 +1,374 @@
+{
+  "_meta": {
+    "purpose": "Reference knowledge for the recommendation engine. Advice is general integrated-pest-management (IPM) guidance, not a prescription.",
+    "disclaimer": "Always follow the label of any product registered in your country, and confirm severe or spreading cases with a local agricultural extension officer.",
+    "review_note": "Have an agronomist review this file before real-world use. Dosages are intentionally omitted: they depend on product, crop and country."
+  },
+
+  "Anthracnose": {
+    "display_name": "Anthracnose",
+    "category": "fungal",
+    "base_risk": 0.65,
+    "spread": "Spreads by rain splash and wind; fastest in warm, wet weather.",
+    "broad_host_range": false,
+    "commonly_affected_crops": ["mango", "banana", "papaya", "grapes", "pomegranate", "orange", "apple", "coffee", "kidneybeans", "cotton", "chilli", "beans"],
+    "summary": "A fungal disease that causes dark, sunken spots on leaves, stems and fruit.",
+    "symptoms": [
+      "Dark brown to black spots on leaves, often with a yellow edge",
+      "Sunken lesions on stems, flowers or fruit",
+      "Spots that join together and make leaves dry out and fall",
+      "Fruit rot that appears during ripening or storage"
+    ],
+    "causes": "Colletotrichum fungi, carried on infected plant debris, seed and tools, and spread by water splash.",
+    "risk_conditions": {"min_humidity": 80, "min_temp": 20, "max_temp": 32, "note": "Warm and humid or rainy weather favours infection."},
+    "immediate_actions": [
+      "Pick off and bag badly affected leaves, shoots and fruit",
+      "Do not compost infected material. Burn it or bury it deep",
+      "Avoid working in the field while plants are wet so you do not spread spores"
+    ],
+    "organic_options": [
+      "Copper-based sprays are accepted in many organic systems. Check local rules and follow the label",
+      "Improve pruning to let air and light through the canopy"
+    ],
+    "chemical_options": [
+      "A registered protectant or systemic fungicide, chosen with an extension officer",
+      "Rotate fungicide groups to slow resistance"
+    ],
+    "prevention": [
+      "Use clean, healthy seed or planting material",
+      "Water at the base of plants, not over the leaves",
+      "Remove fallen leaves and old fruit after harvest",
+      "Rotate crops where possible",
+      "Plant resistant varieties if your supplier offers them"
+    ],
+    "see_expert_if": "Lesions are on fruit or stems, or more than about a third of the foliage is affected."
+  },
+
+  "Aphids": {
+    "display_name": "Aphids",
+    "category": "pest",
+    "base_risk": 0.45,
+    "spread": "Reproduce very quickly and can also carry plant viruses between plants.",
+    "broad_host_range": true,
+    "commonly_affected_crops": [],
+    "summary": "Small sap-sucking insects that cluster on young shoots and the underside of leaves.",
+    "symptoms": [
+      "Clusters of small green, black or yellow insects on new growth",
+      "Curled, puckered or yellowing leaves",
+      "Sticky honeydew and black sooty mould on leaves",
+      "Ants walking up and down the plant"
+    ],
+    "causes": "Population build-up, often when natural enemies are killed by broad-spectrum sprays or when plants are over-fertilised with nitrogen.",
+    "risk_conditions": {"min_temp": 18, "max_temp": 30, "note": "Mild, dry spells let numbers grow quickly."},
+    "immediate_actions": [
+      "Check the underside of leaves on several plants to see how far it has spread",
+      "Wash colonies off with a strong jet of water or wipe them off by hand",
+      "Remove and destroy the most heavily infested shoots"
+    ],
+    "organic_options": [
+      "Insecticidal soap or neem oil sprays, applied to the underside of leaves",
+      "Encourage ladybirds, lacewings and hoverflies by planting flowers nearby"
+    ],
+    "chemical_options": [
+      "A selective insecticide registered for aphids on your crop, only if numbers are above the local threshold",
+      "Avoid broad-spectrum products that kill natural enemies"
+    ],
+    "prevention": [
+      "Do not over-apply nitrogen fertiliser",
+      "Control ants, which protect aphids from predators",
+      "Keep weeds down around the field edges",
+      "Scout weekly during the growing season"
+    ],
+    "see_expert_if": "Leaves show curling or mosaic patterns, which may mean aphids have spread a virus."
+  },
+
+  "Fall_Armyworm": {
+    "display_name": "Fall Armyworm",
+    "category": "pest",
+    "base_risk": 0.85,
+    "spread": "Moths fly long distances and larvae can strip a field in days. This is a priority pest in Africa.",
+    "broad_host_range": false,
+    "commonly_affected_crops": ["maize", "rice", "cotton", "sorghum", "millet", "sugarcane"],
+    "summary": "Caterpillars that eat leaves and bore into the growing point, which can destroy young crops quickly.",
+    "symptoms": [
+      "Ragged holes and window-like scrapes on leaves",
+      "Sawdust-like droppings in the whorl or leaf axils",
+      "Caterpillars with an inverted Y on the head and four dark spots on the tail end",
+      "Egg masses covered in grey scales on the leaf surface"
+    ],
+    "causes": "Spodoptera frugiperda. Females lay egg masses on leaves, and young larvae feed inside the whorl.",
+    "risk_conditions": {"min_temp": 22, "note": "Warm weather speeds up the life cycle and increases the number of generations."},
+    "immediate_actions": [
+      "Scout the field now: inspect 20 or more plants in a zig-zag pattern",
+      "Crush egg masses and hand-pick larvae early in the morning or late in the day",
+      "Treat early. Small larvae are much easier to control than large ones"
+    ],
+    "organic_options": [
+      "Biopesticides such as Bacillus thuringiensis (Bt) or neem-based products, aimed into the whorl",
+      "Push-pull intercropping, which uses desmodium between rows and Napier grass on the border"
+    ],
+    "chemical_options": [
+      "A registered insecticide applied to the whorl, following national guidance and the product label",
+      "Rotate modes of action between sprays and avoid spraying when larvae are already large"
+    ],
+    "prevention": [
+      "Plant early and at the same time as neighbouring farms",
+      "Intercrop or use push-pull where possible",
+      "Keep fields free of weeds that host the pest",
+      "Scout every week from seedling stage"
+    ],
+    "see_expert_if": "More than about 5 to 10 in 100 plants show fresh damage, or the crop is at an early stage."
+  },
+
+  "Healthy": {
+    "display_name": "Healthy plant",
+    "category": "healthy",
+    "base_risk": 0.0,
+    "spread": "No problem detected.",
+    "broad_host_range": false,
+    "commonly_affected_crops": [],
+    "summary": "The model did not detect a supported disease or pest in this photo. This does not confirm that the plant is healthy.",
+    "symptoms": [],
+    "causes": "",
+    "risk_conditions": {},
+    "immediate_actions": [
+      "If symptoms are visible, retake a close, well-lit photo of one affected leaf; include the underside if possible",
+      "If symptoms are spreading or the plant is declining, ask a local agricultural extension officer"
+    ],
+    "organic_options": [
+      "Compost or well-rotted manure to keep soil fertility steady"
+    ],
+    "chemical_options": [],
+    "prevention": [
+      "Water regularly, and at the base of the plant",
+      "Scout the field every week, including the underside of leaves",
+      "Keep tools and boots clean when moving between fields",
+      "Remove weeds that host pests and diseases"
+    ],
+    "see_expert_if": "The plant looks unwell but the photo says healthy. Check for root, stem or nutrient problems."
+  },
+
+  "Leaf_Curl_Virus": {
+    "display_name": "Leaf Curl Virus",
+    "category": "viral",
+    "base_risk": 0.8,
+    "spread": "Spread mainly by whiteflies. Infected plants cannot be cured.",
+    "broad_host_range": false,
+    "commonly_affected_crops": ["cotton", "papaya", "chilli", "tomato", "okra"],
+    "summary": "A viral disease carried by whiteflies that makes leaves curl, thicken and stunts the plant.",
+    "symptoms": [
+      "Leaves curling upward or downward and becoming thick or leathery",
+      "Yellowing or vein thickening on leaves",
+      "Stunted plants with small leaves",
+      "Poor flowering and fruit set"
+    ],
+    "causes": "Begomoviruses, carried between plants by whiteflies. There is no spray that cures the virus.",
+    "risk_conditions": {"min_temp": 25, "note": "Hot, dry weather often brings whitefly outbreaks."},
+    "immediate_actions": [
+      "Remove and destroy badly infected plants early so they cannot spread the virus",
+      "Check for whiteflies. Shake a plant and look for small white insects flying up",
+      "Remove weeds around the field that can hold the virus and the insects"
+    ],
+    "organic_options": [
+      "Yellow sticky traps to monitor and reduce whiteflies",
+      "Neem oil or insecticidal soap against whiteflies, on the underside of leaves",
+      "Reflective mulch to confuse whiteflies"
+    ],
+    "chemical_options": [
+      "A registered insecticide for whitefly control. This protects healthy plants but does not cure infected ones"
+    ],
+    "prevention": [
+      "Use resistant or tolerant varieties where available",
+      "Raise seedlings under insect-proof net",
+      "Remove old crop residues and volunteer plants",
+      "Avoid planting next to an older infected field"
+    ],
+    "see_expert_if": "More than a few plants show symptoms. Spread can be fast and the crop may need replanting."
+  },
+
+  "Mites": {
+    "display_name": "Mites",
+    "category": "pest",
+    "base_risk": 0.5,
+    "spread": "Spread by wind, tools and clothing. Numbers explode in hot, dry weather.",
+    "broad_host_range": true,
+    "commonly_affected_crops": [],
+    "summary": "Tiny sap-sucking pests, often under the leaf, that leave fine speckling and sometimes webbing.",
+    "symptoms": [
+      "Tiny pale speckles or bronzing on leaves",
+      "Fine webbing on the underside of leaves or along shoots",
+      "Leaves that dry out, curl or drop early",
+      "Tiny moving dots visible with a hand lens"
+    ],
+    "causes": "Spider mites and other mite species, which multiply fast in hot, dry and dusty conditions.",
+    "risk_conditions": {"min_temp": 28, "max_humidity": 55, "note": "Hot and dry conditions favour outbreaks."},
+    "immediate_actions": [
+      "Look at the underside of leaves with a hand lens or the zoom on a phone camera",
+      "Wash plants with a strong jet of water to knock mites down",
+      "Remove and destroy heavily infested leaves"
+    ],
+    "organic_options": [
+      "Horticultural oil, insecticidal soap or neem oil, with full coverage of the underside of leaves",
+      "Predatory mites, where available"
+    ],
+    "chemical_options": [
+      "A registered miticide, only if infestation is confirmed. Rotate products because mites quickly become resistant"
+    ],
+    "prevention": [
+      "Reduce dust on paths and field edges",
+      "Avoid water stress, since stressed plants are more attractive to mites",
+      "Avoid broad-spectrum insecticides that kill the predators of mites",
+      "Scout regularly in hot, dry spells"
+    ],
+    "see_expert_if": "Webbing is thick or leaves are dropping across many plants."
+  },
+
+  "Mosaic_Virus": {
+    "display_name": "Mosaic Virus",
+    "category": "viral",
+    "base_risk": 0.8,
+    "spread": "Spread by aphids, whiteflies, infected seed and cuttings, and contaminated tools. Infected plants cannot be cured.",
+    "broad_host_range": false,
+    "commonly_affected_crops": ["papaya", "banana", "watermelon", "muskmelon", "kidneybeans", "mungbean", "blackgram", "mothbeans", "pigeonpeas", "cassava", "tomato", "cucumber"],
+    "summary": "A viral disease that causes a patchwork of light and dark green on leaves and reduces yield.",
+    "symptoms": [
+      "Mottled light and dark green or yellow patches on leaves",
+      "Distorted, puckered or smaller leaves",
+      "Stunted growth",
+      "Deformed or poorly coloured fruit"
+    ],
+    "causes": "Several plant viruses, carried by sap-sucking insects, infected planting material and contaminated tools.",
+    "risk_conditions": {"note": "Higher risk when aphid or whitefly numbers are high."},
+    "immediate_actions": [
+      "Remove and destroy infected plants early. Do not compost them",
+      "Wash hands and disinfect tools after touching infected plants",
+      "Check for aphids or whiteflies and control them"
+    ],
+    "organic_options": [
+      "Yellow sticky traps and neem or soap sprays to reduce insect carriers",
+      "Reflective mulch to deter insects"
+    ],
+    "chemical_options": [
+      "No chemical cures the virus. Insecticides only help by reducing the insects that carry it"
+    ],
+    "prevention": [
+      "Buy certified, virus-free seed and cuttings",
+      "Use resistant varieties where available",
+      "Control weeds that act as virus hosts",
+      "Do not save seed or take cuttings from infected plants"
+    ],
+    "see_expert_if": "Symptoms appear on many plants, or you are planning to keep seed or cuttings from this crop."
+  },
+
+  "Powdery_Mildew": {
+    "display_name": "Powdery Mildew",
+    "category": "fungal",
+    "base_risk": 0.55,
+    "spread": "Spores travel by wind. Unlike most fungi, it can spread even without rain.",
+    "broad_host_range": false,
+    "commonly_affected_crops": ["grapes", "mango", "apple", "watermelon", "muskmelon", "papaya", "mungbean", "blackgram", "lentil", "kidneybeans", "cucumber", "tomato"],
+    "summary": "A fungal disease that forms a white, powdery coating on leaves, stems and sometimes fruit.",
+    "symptoms": [
+      "White or grey powdery patches on the upper side of leaves",
+      "Leaves that turn yellow, twist or dry out",
+      "Coating on young shoots, buds or fruit",
+      "Premature leaf drop in severe cases"
+    ],
+    "causes": "Fungi that grow on the surface of the plant and thrive in moderate temperatures with high humidity but dry leaf surfaces.",
+    "risk_conditions": {"min_humidity": 60, "min_temp": 15, "max_temp": 30, "note": "Cool nights with warm days and high humidity favour it."},
+    "immediate_actions": [
+      "Remove and bag the worst affected leaves",
+      "Space plants or prune to improve airflow",
+      "Treat early. It is much harder to stop once it covers the plant"
+    ],
+    "organic_options": [
+      "Potassium bicarbonate or a milk spray",
+      "Sulfur or neem oil sprays. Do not use sulfur in very hot weather or you may burn the leaves"
+    ],
+    "chemical_options": [
+      "A registered fungicide for powdery mildew on your crop. Rotate groups to slow resistance"
+    ],
+    "prevention": [
+      "Plant resistant varieties where available",
+      "Give plants enough space and avoid crowding",
+      "Avoid too much nitrogen, which makes soft growth that mildew prefers",
+      "Scout in the weeks after humid weather"
+    ],
+    "see_expert_if": "Fruit is affected, or the coating returns after two treatments."
+  },
+
+  "Shoot_and_Fruit_Borer": {
+    "display_name": "Shoot and Fruit Borer",
+    "category": "pest",
+    "base_risk": 0.75,
+    "spread": "Moths lay eggs on shoots and fruit. Larvae are hidden inside the plant so damage is found late.",
+    "broad_host_range": false,
+    "commonly_affected_crops": ["cotton", "pomegranate", "mango", "eggplant", "okra", "tomato", "chilli"],
+    "summary": "Caterpillars that tunnel into shoots and fruit, which causes wilting tips and ruined produce.",
+    "symptoms": [
+      "Wilting or dried shoot tips",
+      "Small entry holes in fruit or shoots, often plugged with droppings",
+      "Fruit that is damaged inside and falls early",
+      "Caterpillars or frass (sawdust-like droppings) around holes"
+    ],
+    "causes": "Moth larvae that bore into soft shoots and fruit, where sprays have a hard time reaching them.",
+    "risk_conditions": {"min_temp": 22, "note": "Warm weather speeds up development."},
+    "immediate_actions": [
+      "Cut off and destroy wilted shoots and damaged fruit. Larvae are inside, so do not just drop them",
+      "Check the field for fresh entry holes every few days",
+      "Collect and dispose of fallen fruit"
+    ],
+    "organic_options": [
+      "Pheromone traps to monitor moth activity",
+      "Bt or neem-based sprays timed to hit young larvae before they bore in"
+    ],
+    "chemical_options": [
+      "A registered insecticide applied when moths are active and larvae are still on the surface. Follow the label and rotate products"
+    ],
+    "prevention": [
+      "Remove and destroy crop residues after harvest",
+      "Rotate with non-host crops",
+      "Use pheromone traps for early warning",
+      "Harvest fruit on time"
+    ],
+    "see_expert_if": "More than about 1 in 10 shoots or fruit are damaged."
+  },
+
+  "Thrips": {
+    "display_name": "Thrips",
+    "category": "pest",
+    "base_risk": 0.5,
+    "spread": "Winged adults move between plants. Some thrips also carry viruses.",
+    "broad_host_range": true,
+    "commonly_affected_crops": [],
+    "summary": "Tiny slender insects that rasp leaves and flowers and leave silvery streaks and black specks.",
+    "symptoms": [
+      "Silvery or bronze streaks and speckles on leaves",
+      "Tiny black droppings",
+      "Distorted young leaves and scarred flowers or fruit",
+      "Flowers that drop before opening"
+    ],
+    "causes": "Thrips feed by scraping and sucking plant cells. Populations grow fast in warm, dry weather.",
+    "risk_conditions": {"min_temp": 24, "max_humidity": 65, "note": "Warm and dry weather favours outbreaks."},
+    "immediate_actions": [
+      "Tap a flower or shoot over white paper and look for tiny moving slivers",
+      "Remove badly damaged leaves and flowers",
+      "Put up blue or yellow sticky traps to see how many are present"
+    ],
+    "organic_options": [
+      "Insecticidal soap or neem oil, with thorough coverage of flowers and the underside of leaves",
+      "Spinosad-based products where registered for organic use",
+      "Reflective mulch to deter them"
+    ],
+    "chemical_options": [
+      "A registered insecticide for thrips on your crop. Rotate products because resistance builds quickly"
+    ],
+    "prevention": [
+      "Control weeds and volunteer plants around the field",
+      "Avoid planting next to onion, cotton or other heavily infested crops",
+      "Keep plants well watered. Stressed plants suffer more",
+      "Protect natural enemies by avoiding broad-spectrum sprays"
+    ],
+    "see_expert_if": "Fruit or flowers are scarred, or plants show spotted wilt-type symptoms that may mean a virus."
+  }
+}

@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#0e1726">
+  <title>Admin Console</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='admin/admin.css') }}">
+</head>
+<body>
+  <div id="boot" class="boot" role="status">Loading…</div>
+  <div id="login" class="login" hidden></div>
+
+  <div id="app" class="shell" hidden>
+    <aside class="side" id="side" aria-label="Main"></aside>
+    <div class="main">
+      <header class="bar" id="bar"></header>
+      <main id="view" tabindex="-1"></main>
+    </div>
+  </div>
+
+  <div id="modal" class="modal" hidden></div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <noscript><p class="boot">The admin console needs JavaScript.</p></noscript>
+  <script src="{{ url_for('static', filename='admin/admin.js') }}" defer></script>
+</body>
+</html>

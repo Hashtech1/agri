@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#153a2b">
+  <title>Expert Portal | Smart Agriculture</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='expert/expert.css') }}">
+</head>
+<body>
+  <div id="boot" class="boot" role="status">Loading the Expert Portal…</div>
+  <main id="portal" class="portal" hidden></main>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <noscript><p class="boot">The Expert Portal needs JavaScript. Please enable it and reload.</p></noscript>
+  <script src="{{ url_for('static', filename='expert/expert.js') }}" defer></script>
+</body>
+</html>

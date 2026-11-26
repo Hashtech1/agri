@@ -1,0 +1,18 @@
+{
+  "algorithm": "RandomForestClassifier(n_estimators=100)",
+  "rows": 2200,
+  "crops": 22,
+  "holdout_accuracy": 0.9955,
+  "holdout_macro_f1": 0.9955,
+  "cv5_accuracy_mean": 0.9955,
+  "cv5_accuracy_std": 0.0032,
+  "feature_importance": {
+    "rainfall": 0.2302,
+    "humidity": 0.2242,
+    "K": 0.1754,
+    "P": 0.1508,
+    "N": 0.0964,
+    "temperature": 0.0724,
+    "ph": 0.0506
+  }
+}
